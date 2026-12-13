@@ -1,0 +1,8 @@
+[package]
+name = "lastchars-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Print the last up-to-three Unicode characters of every line in a text file."
+
+[dependencies]
